@@ -15,8 +15,8 @@
 ![Excel](https://img.shields.io/badge/-Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white)
 
 ### 📫 Связаться со мной
-[![Telegram](https://img.shields.io/badge/-Telegram-26A5E4?style=flat-square&logo=telegram&logoColor=white)](https://t.me/свой_ник)
-[![ВКонтакте](https://img.shields.io/badge/-ВКонтакте-0077FF?style=flat-square&logo=vk&logoColor=white)](https://vk.com/свой_идентификатор)
-[![Pinterest](https://img.shields.io/badge/-Pinterest-E60023?style=flat-square&logo=pinterest&logoColor=white)](https://pinterest.com/свой_ник)
-[![Max](https://img.shields.io/badge/-Max-8A4FFF?style=flat-square&logo=max&logoColor=white)](https://max.ru/свой_ник)
+[![Telegram](https://img.shields.io/badge/-Telegram-26A5E4?style=flat-square&logo=telegram&logoColor=white)](https://t.me/tlskivy)
+[![ВКонтакте](https://img.shields.io/badge/-ВКонтакте-0077FF?style=flat-square&logo=vk&logoColor=white)](https://vk.com/idtls)
+[![Pinterest](https://img.shields.io/badge/-Pinterest-E60023?style=flat-square&logo=pinterest&logoColor=white)](https://pinterest.com/ktaisia015)
+[![Max](https://img.shields.io/badge/-Max-8A4FFF?style=flat-square&logo=max&logoColor=white)](https://max.ru/u/f9LHodD0cOJ4Ivz2gTfw2iaJ7zbEUYBSepSHdDq7OI_dDhsC8Gxi480Bvm4)
 
